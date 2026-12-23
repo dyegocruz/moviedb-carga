@@ -64,9 +64,10 @@ type LocalizationMovieTv struct {
 }
 
 type LocalizationCommon struct {
-	Locale   string `json:"locale" bson:"locale"`
-	Title    string `json:"title" bson:"title"`
-	Synopsis string `json:"synopsis" bson:"synopsis"`
+	Locale     string `json:"locale" bson:"locale"`
+	Title      string `json:"title" bson:"title"`
+	Synopsis   string `json:"synopsis" bson:"synopsis"`
+	PosterPath string `json:"poster_path" bson:"poster_path"`
 }
 
 type LocalizationPerson struct {

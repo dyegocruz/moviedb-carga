@@ -383,15 +383,17 @@ func mergeSerieLocalizationAndTitles(mainSerie Serie, enSerie Serie, alternative
 
 	for i, seasonMain := range mainSerie.Seasons {
 		seasonLocalizationBR := common.LocalizationCommon{
-			Locale:   common.LANGUAGE_PTBR,
-			Title:    seasonMain.Name,
-			Synopsis: seasonMain.Overview,
+			Locale:     common.LANGUAGE_PTBR,
+			Title:      seasonMain.Name,
+			Synopsis:   seasonMain.Overview,
+			PosterPath: seasonMain.PosterPath,
 		}
 
 		seasonLocalizationEN := common.LocalizationCommon{
-			Locale:   common.LANGUAGE_EN,
-			Title:    seasonMain.Name,
-			Synopsis: seasonMain.Overview,
+			Locale:     common.LANGUAGE_EN,
+			Title:      seasonMain.Name,
+			Synopsis:   seasonMain.Overview,
+			PosterPath: seasonMain.PosterPath,
 		}
 
 		if seasonEN, found := seasonByNumberEN[seasonMain.SeasonNumber]; found {
